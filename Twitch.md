@@ -1,6 +1,5 @@
-<div>Before we start. You must be using the Twitch application and you can get this from  (https://app.twitch.tv/download)(https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese]</div>
-
-<div>
+# Before we start. 
+You must be using the Twitch application and you can get this from  [https://app.twitch.tv/download](https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese)
 
 ## Installing a Twitch App Modpack
 
@@ -12,13 +11,9 @@ Since the Twitch App supports mods for many game types now, you need to click th
 
 ![](https://gyazo.com/53dfb2cd85a7848603ae729c6adaa895.png)
 
-</div>
-
 Now you need to choose the second tab on the left. In English it is called "Browse All Modpacks" 
 
 ![](https://gyazo.com/ebfd8b5ef87127826d9d4bbc8ab84002.png)
-
-<div>
 
 Because of a bug in TwitchApp, nothing will be listed by default and the message at the bottom will flash at an insane speed.
 
@@ -31,5 +26,3 @@ In the search box, type " **World of Dragons** "![](https://gyazo.com/d8c2c8ed
 Then click the "World of Dragons" icon to install the package. ![](https://gyazo.com/e2921475dc536982cf8b2e28d6e67f52)![](https://gyazo.com/e2921475dc536982cf8b2e28d6e67f52.png)
 
 Once the package is installed, click it to play. <span>If this is the first time you have installed any Minecraft package via TwitchApp, when the launcher appears, close it and click the package icon again, this second time will install the Forge code that actually allows the package to run. </span>From here, any packages you install will work directly from the box.
-
-</div>
