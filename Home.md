@@ -4,4 +4,4 @@ Consider it your Dragonomicon! The tome of all knowledge for the pack.
 
 In these hollowed pages, unless otherwise stated all knowledge is for the latest version.
 
-If you find a discrepancy please let us know so that we can change it.
+If you find a discrepancy please update the page with the required information. As long as public access is not abused and the pages remain relevant to the mod pack I will continue to allow the editing of the pages to be extended to any registered GitHub user.
