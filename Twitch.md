@@ -1,4 +1,4 @@
-<div>Before we start. You must be using the Twitch application and you can get this from  (https://app.twitch.tv/download){https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese]</div>
+<div>Before we start. You must be using the Twitch application and you can get this from  (https://app.twitch.tv/download)(https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese]</div>
 
 <div>
 
