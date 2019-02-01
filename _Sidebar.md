@@ -5,7 +5,12 @@
 * [[Animal Overload]]
 * [[Creating a Team]]
 * [[Getting Started]]
+* [[ Low FPS, Slow Load, Out of Memory | Ugh]]
 
-## Installing
+# Installing
+## Servers
 * [[Custom Server Install|Server Install]]
 * [[Managed Server Install]]
+## Clients
+* [[MultiMC]]
+* [[Twitch]]
