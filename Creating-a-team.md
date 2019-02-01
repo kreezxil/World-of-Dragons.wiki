@@ -1,0 +1,3 @@
+Press 'E' key on your keyboard to pull up your personal inventory. You will notice that in the upper left corner there are some icons. One of the icons looks like a red person and blue person merging. That's the team icon. Click on it, a box will appear with your name and some colors. Change your name to your team name, only lowercase letters and numbers are allowed and change your color while you are there. Find and hit the green check mark or "ok" button if it is available.
+
+The next screen that pops up is where you can control members, alliances, enemies for your team. However the exit button will make you abandon the team. Therefore, use the 'ESC' key to close this window.
