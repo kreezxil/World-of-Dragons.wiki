@@ -11,9 +11,9 @@ It has come to my attention that there are servers out there that do not allow m
     1. ### On Linux or Mac that will be Terminal.
         - If in Terminal do bash install.sh
     1. ### On Windows that will be Powershell. Normal DOS (cmd) will not work.
-    1. If in Powershell do .\install.ps1    
+        - If in Powershell do .\install.ps1    
         - If you see lots of errors, then as admin do: set-executionpolicy remotesigned
-in either case a lot of things will scroll down your screen.
+In either case a lot of things will scroll down your screen.
 1. When it is finished, upload the following folders and files to your Managed Host in the space for your server folder.
  
 
