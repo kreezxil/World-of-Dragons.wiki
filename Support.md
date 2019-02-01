@@ -4,10 +4,10 @@ If you find something that needs clarification and you know the answer please us
 Before you get started tho, we're Going to need your crash report and this is how you get it.
 
 ## How to find the crash report and logs folders
-- right click on the icon that starts the pack in the twitch launcher
-- choose view profile
-- on the next screen, look in the upper right corner and click on the "..." icon
-- then click on "open folder"
+1. right click on the icon that starts the pack in the twitch launcher
+1. choose view profile
+1. on the next screen, look in the upper right corner and click on the "..." icon
+1. then click on "open folder"
 * both folders will be there
  
 
@@ -18,14 +18,14 @@ In the crash reports folder will be a crash report that is time stamped, the lat
 In the logs folder will be all kinds of files in general we only need the latest.log.
 
 ### Put them on Pastebin.com
-- Open both, 
-- do edit and 
-- select all (ctrl + a), and 
-- then copy, (ctrl + c), 
-- then goto pastebin.com and 
-- in the big empty box paste what you just copied with (ctrl + v). 
-- Hit submit and 
-- copy the new url (address) and 
-- send that to us via the [Issues](https://github.com/kreezxil/World-of-Dragons/issues). 
-- Describe the problem and 
-- your help session will begin after you hit submit.
+1. Open both, 
+1. do edit and 
+1. select all (ctrl + a), and 
+1. then copy, (ctrl + c), 
+1. then goto pastebin.com and 
+1. in the big empty box paste what you just copied with (ctrl + v). 
+1. Hit submit and 
+1. copy the new url (address) and 
+1. send that to us via the [Issues](https://github.com/kreezxil/World-of-Dragons/issues). 
+1. Describe the problem and 
+1. your help session will begin after you hit submit.
