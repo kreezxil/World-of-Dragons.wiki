@@ -6,7 +6,7 @@
 * [[Creating a Team]]
 * [[Getting Started]]
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
-* [[Getting Rammed!|Assign More Ram]]
+* [[Getting Ram|Assign More Ram]]
 
 # Installing
 ## Servers
