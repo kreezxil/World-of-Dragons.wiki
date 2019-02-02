@@ -17,6 +17,6 @@
 * [[Twitch]]
 
 # [[Tech and Energy]]
-## Immersive Engineering
-## Tech Reborn
-## Thermal Foundation
+* [[Immersive Engineering]]
+* [[Tech Reborn]]
+* [[Thermal Foundation]]
