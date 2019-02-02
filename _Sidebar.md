@@ -16,4 +16,4 @@
 * [[MultiMC]]
 * [[Twitch]]
 
-# [[Technology and Energy]]
+# [[Tech and Energy]]
