@@ -10,7 +10,7 @@ If you are not using Major version 14 or later please use the resources at [Worl
 
 World of Dragons is proudly staffed and developed by the following [[Minecraft|https://minecraft.net]] personalities
 - [[Kreezxil]]
-- [[Krampus AKA Rammer_Darksun]](https://github.com/daodragon)
+- [Krampus AKA Rammer_Darksun](https://github.com/daodragon)
 - [[TheAmazingHaru]]
 - [[PureStone9]]
 - [[Uthanak]]
