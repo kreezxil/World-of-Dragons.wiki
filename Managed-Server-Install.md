@@ -4,7 +4,7 @@ It has come to my attention that there are servers out there that do not allow m
 ## In those cases, 
 1. download the modpack to your computer.
 1. Goto where you downloaded it.
-1. Created a new folder called 't'.Uii
+1. Created a new folder called 't'.
 1. Move the downloaded file to the 't' folder.
 1. Enter the 't' folder.
 1. Open your command shell.
