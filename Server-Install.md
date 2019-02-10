@@ -1,5 +1,9 @@
 # Scripts 
-Both Linux and Powershell scripts are included in the server pack to help you install the server.
+Both Linux and Powershell scripts are included in the server pack to help you install the server. Before getting started you will need to move some files.
+## Windows with Powershell
+Move the *.ps1 scripts from the shell_scripts/ folder up one folder. 
+## Linux
+Move the *.sh scripts from the shell_scripts/ folder up one folder
 
 ## Windows
 A window user will need to make sure the powershell execution policy is set. This only needs to be done once as Powershell Admin.
