@@ -1,6 +1,5 @@
 # Before we start. 
-You must be using the Twitch application and you can get this from  [https://app.twitch.tv/download](https://minecraft.curseforge.com/projects/world-of-dragons/pages/wiki/installing-the-pack-portuguese)
-
+You must be using the Twitch application and you can get this from <https://app.twitch.tv/download>
 ## Installing a Twitch App Modpack
 
 Looking for a modpack in Twitch App? Have you just released a modpack and want to make sure it's popping up in the app? No problem, it's easy! This article is a general tutorial on how to find and install a modpack in the Twitch App, but remember that CurseForge was created for Authors, so some terminology can be targeted to those users.
