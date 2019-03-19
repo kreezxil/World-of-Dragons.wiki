@@ -7,6 +7,7 @@
 * [[Getting Started]]
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
 * [[Getting Ram|Assign More Ram]]
+* [[Crash Reports]]
 
 # Installing
 ## Servers
