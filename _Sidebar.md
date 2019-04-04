@@ -8,6 +8,7 @@
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
 * [[Getting Ram|Assign More Ram]]
 * [[Crash Reports]]
+* [[Hostname Issues|Can't Resolve Host Name]]
 
 # Installing
 ## Servers
