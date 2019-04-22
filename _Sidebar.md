@@ -9,6 +9,7 @@
 * [[Getting Ram|Assign More Ram]]
 * [[Crash Reports]]
 * [[Hostname Issues|Can't Resolve Host Name]]
+* [[Twitch Errors]]
 
 # Installing
 ## Servers
