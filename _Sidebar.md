@@ -6,6 +6,7 @@
 * [[Creating a Team]]
 * [[Getting Started]]
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
+* [[Java Parameters]]
 * [[Getting Ram|Assign More Ram]]
 * [[Crash Reports]]
 * [[Hostname Issues|Can't Resolve Host Name]]
