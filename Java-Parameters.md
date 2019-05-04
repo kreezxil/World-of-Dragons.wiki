@@ -60,7 +60,7 @@ The garbage collector is allowed to move the boundary between the tenured genera
 UseGCOverheadLimit is a policy that limits the proportion of the VM’s time that is spent in GC before an OutOfMemory error is thrown. **Here it is disabled with - flag**
 
 ### -XX:+UseBiasedLocking 
-Enables a technique for improving the performance of uncontended synchronization. An object is "biased" toward the thread which first acquires its monitor via a monitorenter bytecode or synchronized method invocation; subsequent monitor-related operations performed by that thread are relatively much faster on multiprocessor machines. Some applications with significant amounts of uncontended synchronization may attain significant speedups with this flag enabled; some applications with certain patterns of locking may see slowdowns, though attempts have been made to minimize the negative impact. [source|https://www.oracle.com/technetwork/java/tuning-139912.html#section4.2.5]
+Enables a technique for improving the performance of uncontended synchronization. An object is "biased" toward the thread which first acquires its monitor via a monitorenter bytecode or synchronized method invocation; subsequent monitor-related operations performed by that thread are relatively much faster on multiprocessor machines. Some applications with significant amounts of uncontended synchronization may attain significant speedups with this flag enabled; some applications with certain patterns of locking may see slowdowns, though attempts have been made to minimize the negative impact. [[source|https://www.oracle.com/technetwork/java/tuning-139912.html#section4.2.5]]
 
 ### -XX:SurvivorRatio=8 
 Ratio of eden/survivor space size. The default value is 8.
@@ -72,7 +72,7 @@ Desired percentage of survivor space used after scavenge.
 Sets the maximum tenuring threshold for use in adaptive GC sizing. The current largest value is 15. The default value is 15 for the parallel collector and is 4 for CMS.
 
 ### -Dfml.ignorePatchDiscrepancies=true 
-[citation needed]
+[[citation needed]]
 
 ### -Dfml.ignoreInvalidMinecraftCertificates=true 
 remove's forge's iron hand with the jar modding. it has no use if you use the vanilla client.
