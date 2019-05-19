@@ -3,13 +3,14 @@
 
 # [[Support]]
 * [[Animal Overload]]
-* [[Creating a Team]]
-* [[Getting Started]]
-* [[Low FPS, Slow Load, Out of Memory|Ugh]]
-* [[Java Parameters]]
-* [[Getting Ram|Assign More Ram]]
 * [[Crash Reports]]
+* [[Creating a Team]]
+* [[Getting Ram|Assign More Ram]]
+* [[Getting Started]]
 * [[Hostname Issues|Can't Resolve Host Name]]
+* [[Java Parameters]]
+* [[Low FPS, Slow Load, Out of Memory|Ugh]]
+* [[Requirements]]
 * [[Twitch Errors]]
 
 # Installing
@@ -21,7 +22,7 @@
 * [[Twitch]]
 
 # [[Tech and Energy]]
+* [[Energy Conversion]]
 * [[Immersive Engineering]]
 * [[Tech Reborn]]
 * [[Thermal Foundation]]
-* [[Energy Conversion]]
