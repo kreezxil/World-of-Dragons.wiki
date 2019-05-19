@@ -17,6 +17,7 @@
 ## Servers
 * [[Custom Server Install|Server Install]]
 * [[Managed Server Install]]
+* [https://minecraft.curseforge.com/projects/world-of-dragons-start-city](Starting World)
 ## Clients
 * [[MultiMC]]
 * [[Twitch]]
