@@ -12,6 +12,7 @@
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
 * [[Requirements]]
 * [[Twitch Errors]]
+* [[Tick Dynamic]]
 
 # Installing
 ## Servers
