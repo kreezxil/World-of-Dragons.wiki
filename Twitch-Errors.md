@@ -13,5 +13,8 @@
 1. install twitch fresh from https://twitch.tv/downloads
 1. install the pack
 
+# Twitch pack won't load
+https://www.minecraftforum.net/forums/support/java-edition-support/2985317-attempting-to-launch-minecraft-using-twitchs
+
 # Notes
 You may add to this wiki to help others where you have failed or succeeded.
