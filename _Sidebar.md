@@ -9,6 +9,7 @@
 * [[Getting Started]]
 * [[Hostname Issues|Can't Resolve Host Name]]
 * [[Java Parameters]]
+* [[Get Java]]
 * [[Low FPS, Slow Load, Out of Memory|Ugh]]
 * [[Requirements]]
 * [[Twitch Errors]]
