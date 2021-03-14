@@ -4,6 +4,10 @@
 # [[Game Play]]
 * [[Claim Systems]]
 * [[Quests]]
+## [[Tech and Energy]]
+* [[Energy Conversion]]
+* [[Immersive Engineering]]
+* [[Tech Reborn]]
 
 # [[Support]]
 * [[Animal Overload]]
@@ -29,9 +33,6 @@
 * [[Twitch]]
 * [[IMPORT A PACK IN TWITCH]]
 
-# [[Tech and Energy]]
-* [[Energy Conversion]]
-* [[Immersive Engineering]]
-* [[Tech Reborn]]
+
 * [[Thermal Foundation]]
 * [[Getting Power]]
