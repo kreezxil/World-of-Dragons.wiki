@@ -3,6 +3,7 @@
 
 # [[Game Play]]
 * [[Claim Systems]]
+* [[Quests]]
 
 # [[Support]]
 * [[Animal Overload]]
