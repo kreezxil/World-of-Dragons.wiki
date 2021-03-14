@@ -1,6 +1,9 @@
 # [[Home]]
 * [[Back Story]]
 
+# [[Game Play]]
+* [[Claim Systems]]
+
 # [[Support]]
 * [[Animal Overload]]
 * [[Crash Reports]]
