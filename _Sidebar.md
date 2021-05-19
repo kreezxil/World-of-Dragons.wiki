@@ -4,6 +4,8 @@
 # [[Game Play]]
 * [[Claim Systems]]
 * [[Quests]]
+* [[Hints]]
+
 ## [[Tech and Energy]]
 * [[Energy Conversion]]
 * [[Immersive Engineering]]
