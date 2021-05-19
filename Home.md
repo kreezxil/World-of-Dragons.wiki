@@ -16,3 +16,5 @@ World of Dragons is proudly staffed and developed by the following [[Minecraft|h
 - [[Uthanak]]
 - [[StormDragon]]
 - [[Dragonclaus]]
+
+World of Dragons was also heavily play tested by [[1Wolfsglory]] of whom by which proved my proof of concept.
