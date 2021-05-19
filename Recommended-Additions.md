@@ -1,0 +1,3 @@
+[[1WolfsGlory]] also recommends the following:
+
+Another couple things I recommend: Fire resistance for Fire dragons, then their ranged attacks are useless. Also, don't melee a dragon, their AOE damage was enough to kill me in a matter of a couple seconds, and I was the strongest player on the server between level and Custom gear. Furthermore, flight is highly recommended. How, though, is up to you. Your Choice :)
